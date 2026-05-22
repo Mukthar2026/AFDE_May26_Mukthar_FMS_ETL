@@ -1,0 +1,121 @@
+participant_name,program_name,rating,comments,submitted_at
+Alice Johnson,React Development Training,5,Excellent hands-on learning experience with real projects,2025-01-10
+Bob Williams,React Development Training,4,Very good session with practical examples and demos,2025-01-15
+Carol Brown,React Development Training,5,Best React training I have ever attended,2025-01-20
+David Jones,React Development Training,3,Decent training but could cover more advanced hooks,2025-02-05
+Emma Davis,React Development Training,5,Outstanding experience that exceeded all my expectations,2025-02-10
+Frank Miller,React Development Training,4,Well organized and very informative throughout,2025-02-15
+Grace Wilson,React Development Training,2,Lacked depth especially in the state management section,2025-03-01
+Henry Moore,React Development Training,4,Good pace with clear and concise explanations,2025-03-10
+Isabella Taylor,React Development Training,5,Perfectly structured course with great hands-on exercises,2025-03-15
+James Anderson,React Development Training,3,Average experience as some topics needed more depth,2025-04-01
+Karen Thomas,React Development Training,4,Solid training with useful real-world applications,2025-04-10
+Liam Jackson,React Development Training,1,Very disappointing experience overall needs improvement,2025-04-15
+Mia White,Python for Data Science,5,Excellent content loved all the data analysis projects,2025-01-12
+Noah Harris,Python for Data Science,4,Great introduction to data science core concepts,2025-01-20
+Olivia Martin,Python for Data Science,5,Best course for data science beginners available,2025-02-01
+Peter Thompson,Python for Data Science,4,Very well structured and highly practical curriculum,2025-02-08
+Quinn Garcia,Python for Data Science,3,Good basics but needs more coverage of advanced topics,2025-02-15
+Rachel Martinez,Python for Data Science,5,Loved the hands-on Jupyter notebook exercises throughout,2025-03-01
+Sam Lee,Python for Data Science,2,Expected much more depth in the machine learning section,2025-03-05
+Tina Chen,Python for Data Science,4,Instructor was very knowledgeable and always helpful,2025-03-12
+Umar Khan,Python for Data Science,5,Completely transformed my understanding of data science,2025-03-20
+Vera Patel,Python for Data Science,3,Content was good but the pace was too fast overall,2025-04-02
+William Scott,Python for Data Science,4,Practical data analysis assignments were excellent,2025-04-08
+Alice Johnson,Python for Data Science,1,Content was outdated and irrelevant to current industry needs,2025-04-18
+Bob Williams,Agile Project Management,5,Excellent practical application of Agile principles,2025-01-14
+Carol Brown,Agile Project Management,4,Very useful for improving our team workflow significantly,2025-01-22
+David Jones,Agile Project Management,5,Outstanding trainer with excellent real-world examples,2025-02-03
+Emma Davis,Agile Project Management,4,Good comprehensive coverage of Scrum and Kanban methods,2025-02-12
+Frank Miller,Agile Project Management,3,Decent but needed more team simulation exercises,2025-02-18
+Grace Wilson,Agile Project Management,5,Best Agile and Scrum training I have ever attended,2025-03-02
+Henry Moore,Agile Project Management,2,Too theoretical without enough practical simulations,2025-03-08
+Isabella Taylor,Agile Project Management,4,Well organized sessions that were very informative,2025-03-14
+James Anderson,Agile Project Management,5,Completely changed how our entire team operates now,2025-03-22
+Karen Thomas,Agile Project Management,3,Average session with nothing particularly new to learn,2025-04-04
+Liam Jackson,Agile Project Management,4,Useful certification prep materials were included,2025-04-12
+Mia White,Agile Project Management,2,Trainer was not adequately prepared for the session,2025-04-20
+Noah Harris,DevOps & CI/CD Workshop,5,Incredible deep dive into modern DevOps practices,2025-01-16
+Olivia Martin,DevOps & CI/CD Workshop,4,Great hands-on experience with Jenkins and GitHub Actions,2025-01-24
+Peter Thompson,DevOps & CI/CD Workshop,5,This training completely transformed our deployment pipeline,2025-02-05
+Quinn Garcia,DevOps & CI/CD Workshop,4,Very practical with real CI/CD pipeline setup exercises,2025-02-14
+Rachel Martinez,DevOps & CI/CD Workshop,3,Good introduction but the scope was too broad overall,2025-02-20
+Sam Lee,DevOps & CI/CD Workshop,5,Best DevOps training program currently available,2025-03-04
+Tina Chen,DevOps & CI/CD Workshop,4,Clear and concise explanations of complex DevOps topics,2025-03-10
+Umar Khan,DevOps & CI/CD Workshop,2,Not enough hands-on lab time was allocated,2025-03-16
+Vera Patel,DevOps & CI/CD Workshop,5,Excellent coverage from basic Git all the way to deployment,2025-03-24
+William Scott,DevOps & CI/CD Workshop,3,Satisfactory but expected more content on Kubernetes,2025-04-06
+Alice Johnson,DevOps & CI/CD Workshop,4,Practical pipeline setup section was extremely valuable,2025-04-14
+Bob Williams,DevOps & CI/CD Workshop,1,Content did not match the advertised training topics at all,2025-04-22
+Carol Brown,Machine Learning Fundamentals,5,Amazing introduction to all the key ML algorithms,2025-01-18
+David Jones,Machine Learning Fundamentals,4,Great balance between theory and hands-on practice,2025-01-26
+Emma Davis,Machine Learning Fundamentals,5,Best machine learning course available for beginners,2025-02-07
+Frank Miller,Machine Learning Fundamentals,4,The hands-on sklearn exercises were excellent,2025-02-16
+Grace Wilson,Machine Learning Fundamentals,3,Good basics but needed many more Python code examples,2025-02-22
+Henry Moore,Machine Learning Fundamentals,5,Completely changed my entire perspective on AI,2025-03-06
+Isabella Taylor,Machine Learning Fundamentals,4,Very well structured and organized curriculum,2025-03-12
+James Anderson,Machine Learning Fundamentals,2,Too much math theory and not enough practical application,2025-03-18
+Karen Thomas,Machine Learning Fundamentals,5,Loved the comprehensive capstone project at the end,2025-03-26
+Liam Jackson,Machine Learning Fundamentals,3,Content was okay but the pace was too slow throughout,2025-04-08
+Mia White,Machine Learning Fundamentals,4,Practical model building exercises were excellent,2025-04-16
+Noah Harris,Machine Learning Fundamentals,1,Prerequisites were not clearly communicated beforehand,2025-04-24
+Olivia Martin,SQL & Database Design,5,Excellent coverage of advanced SQL queries and optimization,2025-01-20
+Peter Thompson,SQL & Database Design,4,Very practical with real database design exercises,2025-01-28
+Quinn Garcia,SQL & Database Design,5,Best database design course I have ever taken,2025-02-09
+Rachel Martinez,SQL & Database Design,4,Clear explanations of all normalization concepts provided,2025-02-18
+Sam Lee,SQL & Database Design,3,Good fundamentals but lacked coverage of advanced topics,2025-02-24
+Tina Chen,SQL & Database Design,5,Trainer was exceptional at explaining SQL optimization,2025-03-08
+Umar Khan,SQL & Database Design,4,Very useful and directly applicable to my daily database work,2025-03-14
+Vera Patel,SQL & Database Design,2,Expected more on NoSQL and modern database technologies,2025-03-20
+William Scott,SQL & Database Design,5,Comprehensive and thorough coverage of all SQL concepts,2025-03-28
+Alice Johnson,SQL & Database Design,3,Average experience as content needs updating for 2025,2025-04-10
+Bob Williams,SQL & Database Design,4,Good exercises on stored procedures and database views,2025-04-18
+Carol Brown,SQL & Database Design,1,Very basic content not suitable for my experience level,2025-04-26
+David Jones,Cloud Computing with AWS,5,Excellent hands-on AWS lab experience with real accounts,2025-02-01
+Emma Davis,Cloud Computing with AWS,4,Great and comprehensive introduction to cloud architecture,2025-02-10
+Frank Miller,Cloud Computing with AWS,5,Outstanding coverage of EC2 S3 and Lambda services,2025-02-19
+Grace Wilson,Cloud Computing with AWS,4,Very practical using real AWS accounts throughout,2025-03-01
+Henry Moore,Cloud Computing with AWS,3,Good intro but covered too much breadth with not enough depth,2025-03-09
+Isabella Taylor,Cloud Computing with AWS,5,Best AWS training program I have ever attended,2025-03-17
+James Anderson,Cloud Computing with AWS,4,Helped me successfully pass the Solutions Architect exam,2025-03-25
+Karen Thomas,Cloud Computing with AWS,2,Labs were frequently disrupted by connectivity issues,2025-04-03
+Liam Jackson,Cloud Computing with AWS,5,Completely transformed my understanding of cloud services,2025-04-11
+Mia White,Cloud Computing with AWS,3,Decent training but needed more focus on cloud security,2025-04-19
+Noah Harris,Cloud Computing with AWS,4,The practical cost optimization section was excellent,2025-04-27
+Olivia Martin,Cloud Computing with AWS,5,Very comprehensive and extremely well-structured program,2025-05-05
+Peter Thompson,Docker & Kubernetes,5,Incredible hands-on container orchestration experience,2025-02-03
+Quinn Garcia,Docker & Kubernetes,4,Great practical Docker and Kubernetes exercises throughout,2025-02-12
+Rachel Martinez,Docker & Kubernetes,5,Best containerization training program currently available,2025-02-21
+Sam Lee,Docker & Kubernetes,4,Very clear explanations of pod and deployment management,2025-03-03
+Tina Chen,Docker & Kubernetes,3,Good basics but the Kubernetes section was too rushed,2025-03-11
+Umar Khan,Docker & Kubernetes,5,Completely transformed our entire team deployment approach,2025-03-19
+Vera Patel,Docker & Kubernetes,4,Very helpful coverage of Helm charts and K8s operators,2025-03-27
+William Scott,Docker & Kubernetes,2,Lab environment kept crashing and disrupting the learning,2025-04-05
+Alice Johnson,Docker & Kubernetes,5,Outstanding trainer with extensive production experience,2025-04-13
+Bob Williams,Docker & Kubernetes,3,Satisfactory session but expected more Helm chart content,2025-04-21
+Carol Brown,Docker & Kubernetes,4,Good comprehensive coverage of service mesh concepts,2025-04-29
+David Jones,Docker & Kubernetes,5,Excellent real-world cluster management hands-on labs,2025-05-07
+Emma Davis,Cybersecurity Essentials,5,Eye-opening and comprehensive introduction to cybersecurity,2025-02-05
+Frank Miller,Cybersecurity Essentials,4,Very practical security assessment and testing exercises,2025-02-14
+Grace Wilson,Cybersecurity Essentials,5,Best cybersecurity fundamentals course currently available,2025-02-23
+Henry Moore,Cybersecurity Essentials,4,Great comprehensive coverage of OWASP top 10 vulnerabilities,2025-03-05
+Isabella Taylor,Cybersecurity Essentials,3,Good basics but needed more coverage of cloud security,2025-03-13
+James Anderson,Cybersecurity Essentials,5,Completely transformed our organization security posture,2025-03-21
+Karen Thomas,Cybersecurity Essentials,4,The live penetration testing demonstration was excellent,2025-03-29
+Liam Jackson,Cybersecurity Essentials,2,Too much dry theory and not enough hands-on hacking practice,2025-04-07
+Mia White,Cybersecurity Essentials,5,Absolutely loved all the capture-the-flag exercises,2025-04-15
+Noah Harris,Cybersecurity Essentials,3,Average session for participants with some prior experience,2025-04-23
+Olivia Martin,Cybersecurity Essentials,4,Useful incident response framework coverage included,2025-05-01
+Peter Thompson,Cybersecurity Essentials,1,Content felt completely recycled from generic IT courses,2025-05-09
+Quinn Garcia,Leadership & Communication,5,Excellent program for developing executive presence skills,2025-02-07
+Rachel Martinez,Leadership & Communication,4,Very practical communication frameworks and techniques,2025-02-16
+Sam Lee,Leadership & Communication,5,Best soft skills and leadership training I have attended,2025-02-25
+Tina Chen,Leadership & Communication,4,Great stakeholder management techniques were covered,2025-03-07
+Umar Khan,Leadership & Communication,3,Decent content but too generic for technical team leads,2025-03-15
+Vera Patel,Leadership & Communication,5,Completely transformed my personal leadership style,2025-03-23
+William Scott,Leadership & Communication,4,Useful conflict resolution frameworks were provided,2025-03-31
+Alice Johnson,Leadership & Communication,2,Expected more relevant examples from the tech industry,2025-04-09
+Bob Williams,Leadership & Communication,5,Outstanding facilitator with incredible positive energy,2025-04-17
+Carol Brown,Leadership & Communication,3,Average session that needed more interactive activities,2025-04-25
+David Jones,Leadership & Communication,4,Good comprehensive coverage of emotional intelligence,2025-05-03
+Emma Davis,Leadership & Communication,1,Completely irrelevant to my current role and needs,2025-05-11
